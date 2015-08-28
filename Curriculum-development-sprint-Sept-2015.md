@@ -24,6 +24,10 @@ _Please add yourself if you are willing to participate and can set most of the c
 * Tracy Teal ([@tracykteal])
 * Naupaka Zimmerman ([@naupaka])
 
+## TODOs
+
+Please add todos, issues, pre-event actions and any other prep for the event to the [corresponding issue on the tracker](https://github.com/Reproducible-Science-Curriculum/planning/issues/1) so they are easier to track for everyone.
+
 [@fmichonneau]: https://github.com/
 [@hlapp]: https://github.com/hlapp
 [@jennybc]: https://github.com/jennybc
