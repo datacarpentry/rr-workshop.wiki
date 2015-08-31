@@ -23,7 +23,7 @@ _Please add yourself if you are willing to participate and can set most of the c
 * Pat Schloss ([@pschloss])
 * Tracy Teal ([@tracykteal])
 * Naupaka Zimmerman ([@naupaka])
-* Karen Cranston ([@kcranston])
+* Karen Cranston ([@kcranston](https://github.com/kcranston))
 
 ## TODOs
 
