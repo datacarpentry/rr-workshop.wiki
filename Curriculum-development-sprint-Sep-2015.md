@@ -12,6 +12,8 @@ The sprint will take place on Wednesday, September 16, 2015. The core time, duri
 
 The event will be virtual, as a [Google Hangout Event](https://plus.google.com/events/c4lltdrva4ghml5secs3e2r3r8c?authkey=CP_XppzQ0aK7sgE).
 
+There is an [etherpad](https://etherpad.mozilla.org/j9EklQZW1M) for notes and chat
+
 ## Participants
 
 _Please add yourself if you are willing to participate and can set most of the core time aside._
