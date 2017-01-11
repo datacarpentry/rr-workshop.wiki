@@ -16,3 +16,17 @@ You can also render and serve the site using Docker, which avoids having to inst
 $ docker pull jekyll/jekyll
 $ docker run --volume=$(pwd):/srv/jekyll -it -p 127.0.0.1:4000:4000 jekyll/jekyll jekyll serve --config _config.yml,_config-dev.yml
 ```
+
+The `Makefile` implements both commands, so you can also just say this:
+
+```sh
+# serves site locally using a locally installed jekyll build
+$ make serve
+```
+
+Or this:
+
+```sh
+# serves site locally using a Docker container, do Docker must be installed
+$ make serve-docker
+```
